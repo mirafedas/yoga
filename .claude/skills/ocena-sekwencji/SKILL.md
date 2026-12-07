@@ -32,18 +32,18 @@ Częste synonimy (nazwa z sekwencji → nazwa w katalogu):
 - Prasarita Padottanasana → Moordhasana
 - półmostek, mostek na barkach → Kandharasana; mostek → Setu asana
 - kot-krowa → Marjariasana; pies z głową w dół → Adho Mukha Svanasana
-- wielbłąd → Ustrasana; ryba → Matsyasana; łuk → Dhanurasana; kobra → Bhujangasana
+- wielbłąd → Ushtrasana; ryba → Matsyasana; łuk → Dhanurasana; kobra → Bhujangasana
 - motyl → Baddha Konasana; motyl w leżeniu → Supta Baddha Konasana (brak w katalogu, traktuj jako biodra/neutralizującą)
 - gołąb → Eka Pada Rajakapotasana; łódka → Navasana; rowerki → Pada Sanchalanasana
 - skręt w leżeniu → Jathara Parivartanasana; półskręt mędrca → Ardha Matsyendrasana
-- Uttanasana / Ardha Uttanasana: brak w katalogu, traktuj jako skłon stojący (jak Padahastasana)
+- Uttanasana / Ardha Uttanasana: brak w katalogu, traktuj jako skłon stojący (jak Padahastanasana)
 - Savasana / Shavasana: relaksacja
 
 Nazwy nierozpoznane wypisz w raporcie i oceniaj je według opisu, nie zgaduj w ciszy.
 
 Każdej pozycji nadaj **funkcję** (nie tylko kategorię z pliku):
 - `rozgrzewka`, `stojąca` (+ `rot-zewn` / `rot-wewn` biodra), `równowaga-stojąca`, `skręt-stojący`, `core`, `balans-na-rękach`,
-- `wygięcie-lekkie` (Bhujangasana, Saral Bhujangasana, Kandharasana, Makarasana, Ardha Shalabhasana, Sfinks) / `wygięcie-głębokie` (Dhanurasana, Ustrasana, Chakrasana, Matsyasana, Supta Vajrasana, Natarajasana, Eka Pada Rajakapotasana z wygięciem),
+- `wygięcie-lekkie` (Bhujangasana, Saral Bhujangasana, Kandharasana, Makarasana, Ardha Shalabhasana, Sfinks) / `wygięcie-głębokie` (Dhanurasana, Ushtrasana, Chakrasana, Matsyasana, Supta Vajrasana, Natarajasana, Eka Pada Rajakapotasana z wygięciem),
 - `skręt-leżący/siedzący`, `skłon-asymetryczny` / `skłon-symetryczny`, `biodra`, `odwrócona` (pół / pełna), `neutralizująca`, `relaksacja`.
 
 Zaznacz też, czy pozycja jest wykonywana na jedną stronę (asymetryczna).

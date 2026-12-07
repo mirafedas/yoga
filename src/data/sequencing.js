@@ -62,7 +62,7 @@ export const fazy = [
       'Shalabhasana',
       'Dhanurasana',
       'Kandharasana',
-      'Ustrasana',
+      'Ushtrasana',
       'Matsyasana'
     ]
   },
@@ -219,7 +219,7 @@ export const grupy = [
         id: 'ST9',
         waga: 'ważna',
         tekst: 'Po bloku stojącym pozycja neutralizująca.',
-        przyklad: 'Padahastasana (chwyt łokci, luźne barki i szyja), Adho Mukha Svanasana, Uttanasana, Moordhasana po asymetrycznych, Tadasana.'
+        przyklad: 'Padahastanasana (chwyt łokci, luźne barki i szyja), Adho Mukha Svanasana, Uttanasana, Moordhasana po asymetrycznych, Tadasana.'
       },
       {
         id: 'ST10',
@@ -330,7 +330,7 @@ export const grupy = [
         id: 'WT5',
         waga: 'ważna',
         tekst: 'Stopniuj: najpierw lekkie wygięcia, potem intensywne, na końcu neutralizacja.',
-        przyklad: 'Bhujangasana, Kandharasana → Shalabhasana → Dhanurasana → Ustrasana.'
+        przyklad: 'Bhujangasana, Kandharasana → Shalabhasana → Dhanurasana → Ushtrasana.'
       },
       {
         id: 'WT6',
@@ -538,7 +538,7 @@ export const grupy = [
 export const neutralizacja = [
   {
     po: 'Intensywne stojące (Wojownik I/II, Parsvakonasana)',
-    czym: 'Adho Mukha Svanasana, Uttanasana, Padahastasana, Moordhasana (po asymetrycznych), Tadasana',
+    czym: 'Adho Mukha Svanasana, Uttanasana, Padahastanasana, Moordhasana (po asymetrycznych), Tadasana',
     nie: ''
   },
   {
@@ -613,7 +613,7 @@ export const progresje = [
   },
   {
     nazwa: 'Seria wygięć',
-    kroki: ['Bhujangasana', 'Shalabhasana', 'Dhanurasana', 'Ustrasana']
+    kroki: ['Bhujangasana', 'Shalabhasana', 'Dhanurasana', 'Ushtrasana']
   },
   {
     nazwa: 'Skręty stojące',

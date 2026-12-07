@@ -562,7 +562,7 @@ export const asanas = [
     image: 'img/Hasta Pada Angushthasana.png'
   },
   {
-    name: 'Padahastasana',
+    name: 'Padahastanasana',
     polishName: 'Skłon do przodu z dłońmi pod stopami',
     przeciwskazania: 'poważne dolegliwości pleców, rwa kulszowa, choroby serca, wysokie ciśnienie krwi, przepuklina brzuszna',
     korzysci: 'masuje i tonizuje narządy trawienne, łagodzi wzdęcia, zaparcia i niestrawność, stymuluje nerwy rdzeniowe, zwiększa witalność, poprawia metabolizm i koncentrację',
@@ -579,7 +579,7 @@ export const asanas = [
       'Zrelaksuj się w pozycji wyprostowanej przed kontynuowaniem następnej rundy.'
     ],
     oddychanie: 'Wdychaj w pozycji początkowej. Wydychaj podczas pochylania się do przodu. Oddychaj powoli i głęboko w pozycji końcowej. Wdychaj podczas powrotu do pozycji początkowej.',
-    image: 'img/Padahastasana.png'
+    image: 'img/Padahastanasana.png'
   },
   {
     name: 'Sarpasana',
@@ -935,7 +935,7 @@ export const asanas = [
 
   /* POZYCJE RÓWNOWAGI */
   {
-    name: 'Ardha Padmottanasana',
+    name: 'Ardha Padma Padmottanasana',
     polishName: 'Pozycja pół lotosu z wyciągniętą nogą',
     etymologia: 'Ardha – „połowa”, Padma – „lotos”, Uttana – „intensywne rozciągnięcie, wyciągnięcie”',
     przeciwskazania: 'jak w innych wcześniejszych pozycjach równowagi',
@@ -952,7 +952,7 @@ export const asanas = [
     ],
     oddychanie: 'Wdychaj, siedząc. Wstrzymaj oddech, przyjmując i utrzymując pozycję końcową, lub oddychaj normalnie, jeśli utrzymujesz pozycję przez dłuższy czas. Wydech po opuszczeniu stopy na podłogę.',
     swiadomosc: 'Fizyczna – na utrzymaniu równowagi z użyciem stałego punktu. Duchowa – na czakrę swadhisthana (sakralna).',
-    image: 'img/Ardha Padmottanasana.png'
+    image: 'img/Ardha Padma Padmottanasana.png'
   },
   {
     name: 'Baka Dhyanasana',
@@ -1105,7 +1105,7 @@ export const asanas = [
   /* AKTYWACJA TUŁOWIA */
   {
     name: 'Dandayamana Bharmanasana',
-    polishName: 'Pozycja na czworakach z wyciągniętą nogą i ramieniem',
+    polishName: 'Pozycja na czworakach z wyciągniętą nogą i ramionami',
     przeciwskazania: 'urazy nadgarstków, barków i kolan, silne bóle dolnego odcinka pleców',
     korzysci: 'wzmacnia mięśnie głębokie tułowia, pleców i pośladków, stabilizuje kręgosłup i miednicę, poprawia równowagę i koordynację, przygotowuje do trudniejszych pozycji balansowych',
     image: 'img/Dandayamana Bharmanasana.png'

@@ -8,7 +8,7 @@ Wagi: **krytyczna** = bezpieczeństwo, **ważna** = struktura sekwencji, **wskaz
 2. **Rozgrzewka** (Muladhara): Mobilizacja stawów, kręgosłupa, bioder i barków. Np.: Pawanmuktasana, Surya Namaskar, Marjariasana, Jathara Parivartanasana (łagodnie).
 3. **Asany stojące** (Muladhara · Swadhisthana · Manipura): Fundament: od Tadasany przez skłon z bioder, psa, rotacje zewnętrzne, wewnętrzne, równowagi, do skrętów stojących. Np.: Tadasana, Uttanasana, Adho Mukha Svanasana, Virabhadrasana II, Trikonasana, Virabhadrasana I, Parsvottanasana, Eka Pada Pranamasana, Garudasana.
 4. **Aktywacja tułowia** (Manipura): Krótkie serie core tuż przed wyzwaniem: balansem na rękach, odwróconą albo wymagającą pozycją stojącą. Np.: Navasana, Santolanasana, Pada Sanchalanasana, Dandayamana Bharmanasana.
-5. **Kulminacja: wygięcia, balanse, odwrócone** (Anahata · Vishuddha): Ekspansja. Od lekkich do intensywnych wygięć; po drodze neutralizacja. Np.: Bhujangasana, Shalabhasana, Dhanurasana, Kandharasana, Ustrasana, Matsyasana.
+5. **Kulminacja: wygięcia, balanse, odwrócone** (Anahata · Vishuddha): Ekspansja. Od lekkich do intensywnych wygięć; po drodze neutralizacja. Np.: Bhujangasana, Shalabhasana, Dhanurasana, Kandharasana, Ushtrasana, Matsyasana.
 6. **Skręty** (Manipura · Swadhisthana): Integracja. Skręty kierują energię do centrum i neutralizują wygięcia. Np.: Ardha Matsyendrasana, Jathara Parivartanasana, Parivritti Janu Sirshasana.
 7. **Skłony w przód i biodra** (Swadhisthana): Wyciszenie i introspekcja. Najpierw asymetryczne, potem symetryczne. Np.: Janu Sirshasana, Paschimottanasana, Baddha Konasana, Supta Baddha Konasana.
 8. **Relaksacja** (Sahasrara): Ugruntowanie. Savasana, oddech i tętno wracają do normy. Np.: Savasana, Advasana.
@@ -39,7 +39,7 @@ Wektory energii: Ziemia → Niebo (uziemienie → lekkość); Wysiłek zewnętrz
 - **ST6** [wskazówka] Skręty stojące od najłatwiejszego. _Np.: Parivrtta Utkatasana → Parivrtta Ardha Chandrasana → Parivrtta Trikonasana._
 - **ST7** [ważna] Równowagi stojące: u początkujących wcześniej w bloku, bo wymagają świeżości. Rotacja zewnętrzna przed wewnętrzną. _Np.: Eka Pada Pranamasana → Garudasana._
 - **ST8** [ważna] Objętość bloku. Początkujący: maks. 2 asany na stronę, kilka świadomych oddechów, bez długiego trzymania. Grupa ogólna: 3–5 asan z wydłużonymi oddechami.
-- **ST9** [ważna] Po bloku stojącym pozycja neutralizująca. _Np.: Padahastasana (chwyt łokci, luźne barki i szyja), Adho Mukha Svanasana, Uttanasana, Moordhasana po asymetrycznych, Tadasana._
+- **ST9** [ważna] Po bloku stojącym pozycja neutralizująca. _Np.: Padahastanasana (chwyt łokci, luźne barki i szyja), Adho Mukha Svanasana, Uttanasana, Moordhasana po asymetrycznych, Tadasana._
 - **ST10** [wskazówka] Miejsce w lekcji: po rozgrzewce lub Surya Namaskar, przed pozycjami zaawansowanymi (wygięcia, głębokie skręty, balanse), przed partią parterową.
 - **ST11** [wskazówka] Grupuj pozycje o tej samej biomechanice, np. blok w płaszczyźnie czołowej. _Np.: Virabhadrasana II → Parsvakonasana → Trikonasana._
 - **ST12** [wskazówka] Praca z barkami w stojących: Virabhadrasana I z rękami w koszyczku za plecami lub jak w Gomukhasanie; płytsza Moordhasana; Sirsha Angustha Yogasana z ugiętą przednią nogą.
@@ -63,7 +63,7 @@ Wektory energii: Ziemia → Niebo (uziemienie → lekkość); Wysiłek zewnętrz
 - **WT2** [krytyczna] Bardzo napięte czworogłowe i zginacze bioder blokują wygięcie: najpierw je rozluźnij albo nie wprowadzaj głębokich wygięć.
 - **WT3** [ważna] Przygotuj barki (rotacja zewnętrzna ramion). _Np.: Gomukhasana, Vajrasana z objęciem siebie i rękami za plecami, koszyczek za plecami w Wojowniku lub Ardha/Ashta Chandrasanie, Moordhasana, Kandharasana przed Ustrasaną._
 - **WT4** [ważna] Przygotuj biodra. _Np.: Baddha Konasana siedząc → leżąc (wałek pod kręgosłup), Ardha Chandrasana, Ashta Chandrasana._
-- **WT5** [ważna] Stopniuj: najpierw lekkie wygięcia, potem intensywne, na końcu neutralizacja. _Np.: Bhujangasana, Kandharasana → Shalabhasana → Dhanurasana → Ustrasana._
+- **WT5** [ważna] Stopniuj: najpierw lekkie wygięcia, potem intensywne, na końcu neutralizacja. _Np.: Bhujangasana, Kandharasana → Shalabhasana → Dhanurasana → Ushtrasana._
 - **WT6** [krytyczna] Po wygięciach nie od razu skłony w przód. Seria wygięć → pozycje neutralizujące → dopiero skłony.
 - **WT7** [krytyczna] Nie łącz bezpośrednio głębokich wygięć z głębokimi skrętami. Potrzebna pozycja przejściowa. _Np.: Makarasana lub Adho Mukha Svanasana._
 - **WT8** [ważna] Neutralizuj zgodnie z rodzajem wygięcia (zob. tabelę neutralizacji).
@@ -114,7 +114,7 @@ Wektory energii: Ziemia → Niebo (uziemienie → lekkość); Wysiłek zewnętrz
 
 | Po czym | Czym neutralizować | Nie od razu |
 |---|---|---|
-| Intensywne stojące (Wojownik I/II, Parsvakonasana) | Adho Mukha Svanasana, Uttanasana, Padahastasana, Moordhasana (po asymetrycznych), Tadasana | – |
+| Intensywne stojące (Wojownik I/II, Parsvakonasana) | Adho Mukha Svanasana, Uttanasana, Padahastanasana, Moordhasana (po asymetrycznych), Tadasana | – |
 | Aktywacja tułowia (Navasana, Padotthanasana) | Balasana, Kandharasana, Supta Baddha Konasana, Supta Matsyendrasana | głębokie wygięcia w tył |
 | Wygięcia w leżeniu na brzuchu | leżenie na plecach, Balasana z szeroko kolanami i złączonymi dużymi palcami, Happy Baby, Savasana z wałkiem pod kolanami | skłony w przód, głębokie skręty |
 | Wygięcia na stojąco | Adho Mukha Svanasana z akcentem na wydłużanie pleców | skłony w przód, głębokie skręty |
@@ -130,7 +130,7 @@ Uniwersalne pozycje neutralizujące: Adho Mukha Svanasana (neutralizuje większo
 - Wygięcia na brzuchu: Makarasana → Sfinks → Saral Dhanurasana → Dhanurasana
 - Wygięcia z klęku: Veerasana → Supta Veerasana → Matsyasana
 - Szarańcza: Ardha Shalabhasana → Shalabhasana
-- Seria wygięć: Bhujangasana → Shalabhasana → Dhanurasana → Ustrasana
+- Seria wygięć: Bhujangasana → Shalabhasana → Dhanurasana → Ushtrasana
 - Skręty stojące: Parivrtta Utkatasana → Parivrtta Ardha Chandrasana → Parivrtta Trikonasana
 - Skręty siedzące: Ardha Matsyendrasana → Jathara Parivartanasana → Parivritti Janu Sirshasana
 - Skłony siedzące: Janu Sirshasana → Paschimottanasana

@@ -3,11 +3,17 @@ import { repeat } from 'lit/directives/repeat.js';
 import './card.js';
 import { asanas as allAsanas } from '../data/asanas.js';
 import { asanas as learningAsanas } from '../data/asanas-to-learn.js';
+import { ryt300 } from '../data/ryt300.js';
 
 const searchParams = new URLSearchParams(window.location.search);
-const asanas = searchParams.get('learn') === 'on'
+const baseAsanas = searchParams.get('learn') === 'on'
   ? learningAsanas
   : allAsanas;
+
+const ryt300Names = new Set(ryt300);
+const asanas = searchParams.get('ryt300') === 'on'
+  ? baseAsanas.filter((asana) => ryt300Names.has(asana.name))
+  : baseAsanas;
 
 const visibleAsanas = searchParams.get('train') === 'on'
   ? getRandomAsanas(asanas, 10)

@@ -1,6 +1,6 @@
 # Katalog asan (z asanas.js)
 
-Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż ich główna funkcja w sekwencji, np. Adho Mukha Svanasana jest wśród stojących, a Chakrasana i Padahastasana wśród relaksacyjnych. Klasyfikuj po funkcji (patrz SKILL.md, krok 2).
+Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż ich główna funkcja w sekwencji, np. Adho Mukha Svanasana jest wśród stojących, a Chakrasana i Padahastanasana wśród relaksacyjnych. Klasyfikuj po funkcji (patrz SKILL.md, krok 2).
 
 ## POZYCJE STOJĄCE
 
@@ -50,9 +50,9 @@ Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż 
 - Shalabhasana – Pozycja szarańczy
 - Supta Vajrasana – Leżąca pozycja diamentu
 - Tiryaka Bhujangasana – Skrętna kobra
-- Ustrasana – Pozycja wielbłąda
+- Ushtrasana – Pozycja wielbłąda
 - Utthan Pristhasana – Pozycja jaszczurki
-- Viparita Karani – Pozycja odwrócona – nogi w górze
+- Vipareeta Karani Asana – Pozycja odwrócona – nogi w górze
 
 ## POZYCJE RELAKSACYJNE
 
@@ -60,7 +60,7 @@ Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż 
 - Ardha Shalabhasana – Pozycja pół szarańczy (świerszcza)
 - Chakrasana – Pozycja koła
 - Hasta Pada Angushthasana – Leżąca pozycja ręki do dużego palca
-- Padahastasana – Skłon do przodu z dłońmi pod stopami
+- Padahastanasana – Skłon do przodu z dłońmi pod stopami
 - Sarpasana – Pozycja węża
 - Utthita Janu Sirshasana – Pozycja głowy pomiędzy kolanami
 
@@ -95,7 +95,7 @@ Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż 
 
 ## POZYCJE RÓWNOWAGI
 
-- Ardha Padmottanasana – Pozycja pół lotosu z wyciągniętą nogą
+- Ardha Padma Padmottanasana – Pozycja pół lotosu z wyciągniętą nogą
 - Baka Dhyanasana – Pozycja cierpliwego kruka / Kakasana
 - Bakasana – Pozycja żurawia / pełnego kruka
 - Eka Hasta Bhujasana – Pozycja jednej ręki na ramieniu / trąby słonia
@@ -112,7 +112,7 @@ Kategorie wg pliku asanas.js. Uwaga: niektóre asany są w kategorii innej niż 
 
 ## AKTYWACJA TUŁOWIA
 
-- Dandayamana Bharmanasana – Pozycja na czworakach z wyciągniętą nogą i ramieniem
+- Dandayamana Bharmanasana – Pozycja na czworakach z wyciągniętą nogą i ramionami
 - Navasana – Pozycja łodzi / okrętu
 - Pada Sanchalanasana – Rowerki jogiczne
 - Padotthanasana – Pozycja uniesionych nóg

@@ -24,7 +24,7 @@ export const asanas = [
       stabilizacja: 'mięśnie własne stóp, rotatory wewnętrzne nóg, zginacze i przywodziciele bioder, prostowniki grzbietu, mięsień poprzeczny brzucha, stabilizatory barków (szczególnie protraktory, zginacze i prostowniki), rotatory zewnętrzne ramion, prostowniki łokci, zginacze nadgarstków',
       asanyStabilizujace: 'Anjaneyasana, Bidalasana, Phalakasana, Shishulasana, Tadasana, Uttanasana. Modyfikacja: dłonie na ścianie na wysokości bioder, biodra zgięte pod kątem prostym, tułów neutralny, ramiona w pełni wyprostowane',
       przygotowujeDo: 'pozycja ogólnorozwojowa; dobre przygotowanie do pozycji stojących, balansów na rękach i pełnych pozycji odwróconych, w tym Bakasany, Adho Mukha Vrksasany, Salamba Sirsasany I i II; Uttanasana',
-      kontrpozycje: 'Balasana, Apanasana, Supta Parivartanasana, Viparita Karani, Savasana',
+      kontrpozycje: 'Balasana, Apanasana, Supta Parivartanasana, Vipareeta Karani Asana, Savasana',
     },
     notatki: [
       'Wejście z deski albo z Marjariasany – w tym drugim przypadku dłonie przesuń o długość dłoni do przodu.',
@@ -778,7 +778,7 @@ export const asanas = [
       asanyOtwierajace: 'Bidalasana; wykonywana stopniowo jest pozycją otwierającą przed wygięciami do tyłu',
       stabilizacja: 'zginacze nadgarstków, zginacze łokci, rotatory ramion, klatka piersiowa, stabilizatory barków (szczególnie przywodziciele, protraktory i retraktory łopatek), mięsień poprzeczny brzucha, prostowniki kręgosłupa, prostowniki bioder i kolan, łydki',
       asanyStabilizujace: 'Bidalasana; wykonywana stopniowo jest pozycją przygotowawczą do wygięć do tyłu',
-      przygotowujeDo: 'Urdhva Mukha Svanasana, Raj Kapotasana, Ustrasana, Bhekasana, Eka Pada Bakasana',
+      przygotowujeDo: 'Urdhva Mukha Svanasana, Raj Kapotasana, Ushtrasana, Bhekasana, Eka Pada Bakasana',
       kontrpozycje: 'Adho Mukha Svanasana, Balasana, prosty skręt w leżeniu na plecach, Apanasana, Supta Baddha Konasana',
     },
     notatki: [
@@ -812,7 +812,7 @@ export const asanas = [
       asanyOtwierajace: 'Anjaneyasana, Ashta Chandrasana, Bidalasana, Salabhasana A i C, Setu Bandha Sarvangasana, Urdhva Mukha Svanasana, Virasana',
       stabilizacja: 'prostowniki grzbietu, prostowniki i przywodziciele bioder, mięsień poprzeczny brzucha, retraktory łopatek, prostowniki kolan, zginacze grzbietowe stóp',
       asanyStabilizujace: 'Bhujangasana, Pursvottanasana, Salabhasana A i C, Setu Bandha Sarvangasana',
-      przygotowujeDo: 'Parsva Dhanurasana, Bhekasana, Raj Kapotasana, Ustrasana, Laghu Vajrasana',
+      przygotowujeDo: 'Parsva Dhanurasana, Bhekasana, Raj Kapotasana, Ushtrasana, Laghu Vajrasana',
       kontrpozycje: 'Balasana, Apanasana, Ardha Matsyendrasana, Supta Parivartanasana',
     },
     notatki: [
@@ -876,9 +876,9 @@ export const asanas = [
     sekwencjonowanie: {
       odpowiednik: 'Setu Bandha Sarvangasana (pozycja mostu)',
       otwarcie: 'zginacze łokci, zginacze barków i mięśnie unoszące barki, klatka piersiowa, zginacze bioder, rotatory zewnętrzne nóg',
-      asanyOtwierajace: 'Bhekasana, Bhujangasana, Dhanurasana, Salabhasana A i C, Setu Bandha Sarvangasana, Supta Virasana, Urdhva Mukha Svanasana, Ustrasana',
+      asanyOtwierajace: 'Bhekasana, Bhujangasana, Dhanurasana, Salabhasana A i C, Setu Bandha Sarvangasana, Supta Virasana, Urdhva Mukha Svanasana, Ushtrasana',
       stabilizacja: 'stabilizatory barków (szczególnie retraktory łopatek, przywodziciele i prostowniki), prostowniki grzbietu, prostowniki i przywodziciele bioder, rotatory wewnętrzne nóg, mięśnie własne stóp',
-      asanyStabilizujace: 'Bhujangasana, Dhanurasana, Eka Pada Raj Kapotasana I, Salamba Sarvangasana, Setu Bandha Sarvangasana, Supta Virasana, Urdhva Mukha Svanasana, Ustrasana',
+      asanyStabilizujace: 'Bhujangasana, Dhanurasana, Eka Pada Raj Kapotasana I, Salamba Sarvangasana, Setu Bandha Sarvangasana, Supta Virasana, Urdhva Mukha Svanasana, Ushtrasana',
       przygotowujeDo: 'głębsze wygięcia do tyłu, np. Urdhva Dhanurasana, Bhujangasana; wariant z jedną nogą uniesioną (Eka Pada); przejście do Salamba Sarvangasany',
       kontrpozycje: 'Apanasana, proste skręty, Supta Baddha Konasana, Ananda Balasana, Balasana, skłony do przodu w siadzie',
     },
@@ -938,7 +938,7 @@ export const asanas = [
       otwarcie: 'prostowniki kolan, przywodziciele i prostowniki bioder, rotatory wewnętrzne nóg; mięśnie brzucha, klatka piersiowa, zginacze barków, gardło (przód szyi)',
       asanyOtwierajace: 'Padmasana i pozycje do niej przygotowujące, Setu Bandha Sarvangasana, Uttana Padasana',
       stabilizacja: 'zginacze i przywodziciele bioder, rotatory wewnętrzne nóg, prostowniki kolan, zginacze grzbietowe stóp, prostowniki grzbietu, mięsień poprzeczny brzucha, retraktory łopatek i prostowniki barków, prostowniki łokci, szyja',
-      asanyStabilizujace: 'Adho Mukha Svanasana, Anjaneyasana, Ardha Uttanasana, Ashta Chandrasana, Dandasana, Dhanurasana, Navasana, Salabhasana A i C, Supta Virasana, Urdhva Mukha Svanasana, Ustrasana',
+      asanyStabilizujace: 'Adho Mukha Svanasana, Anjaneyasana, Ardha Uttanasana, Ashta Chandrasana, Dandasana, Dhanurasana, Navasana, Salabhasana A i C, Supta Virasana, Urdhva Mukha Svanasana, Ushtrasana',
       przygotowujeDo: 'przejście do Uttana Padasany, Chakorasana',
       kontrpozycje: 'Apanasana, Ananda Balasana, Savasana',
     },
@@ -1003,9 +1003,9 @@ export const asanas = [
     sekwencjonowanie: {
       odpowiednik: 'Pursvottanasana (odwrócona deska)',
       otwarcie: 'zginacze grzbietowe stóp, zginacze bioder, mięśnie brzucha, klatka piersiowa, zginacze barków i mięśnie unoszące barki, gardło (przód szyi)',
-      asanyOtwierajace: 'Anjaneyasana, Prasarita Padottanasana C, Setu Bandha Sarvangasana, Ustrasana, Virasana',
+      asanyOtwierajace: 'Anjaneyasana, Prasarita Padottanasana C, Setu Bandha Sarvangasana, Ushtrasana, Virasana',
       stabilizacja: 'synergiści nadgarstków, rotatory wewnętrzne ramion, stabilizatory barków (szczególnie retraktory łopatek i mięśnie obniżające barki), gardło, prostowniki grzbietu, mięsień poprzeczny brzucha, prostowniki i przywodziciele bioder, łydki',
-      asanyStabilizujace: 'Adho Mukha Svanasana, Ardha Uttanasana, Chaturanga Dandasana, Dandasana, Matsyasana, Navasana, Phalakasana, Salabhasana A i C, Salamba Sarvangasana, Setu Bandha Sarvangasana, Supta Virasana, Tadasana, Urdhva Dhanurasana, Urdhva Mukha Svanasana, Ustrasana, Vasisthasana',
+      asanyStabilizujace: 'Adho Mukha Svanasana, Ardha Uttanasana, Chaturanga Dandasana, Dandasana, Matsyasana, Navasana, Phalakasana, Salabhasana A i C, Salamba Sarvangasana, Setu Bandha Sarvangasana, Supta Virasana, Tadasana, Urdhva Dhanurasana, Urdhva Mukha Svanasana, Ushtrasana, Vasisthasana',
       przygotowujeDo: 'wariant z jedną nogą uniesioną (Eka Pada), „przewrócenie” psa z głową w dół (flip dog)',
       kontrpozycje: 'Adho Mukha Svanasana, ćwiczenia rozluźniające nadgarstki, Balasana, Supta Parivartanasana, skłony do przodu w siadzie',
     },
@@ -1042,7 +1042,7 @@ export const asanas = [
     },
     notatki: [
       'Pozycja w leżeniu na brzuchu; intensywniejsza niż Ardha Shalabhasana.',
-      'W serii wygięć: Bhujangasana > Shalabhasana > Dhanurasana > Ustrasana.',
+      'W serii wygięć: Bhujangasana > Shalabhasana > Dhanurasana > Ushtrasana.',
     ],
     image: 'img/Shalabhasana.png'
   },
@@ -1090,7 +1090,7 @@ export const asanas = [
     image: 'img/Tiryaka Bhujangasana.png'
   },
   {
-    name: 'Ustrasana',
+    name: 'Ushtrasana',
     polishName: 'Pozycja wielbłąda',
     etymologia: 'Ustra – „wielbłąd”',
     przeciwskazania: 'urazy kręgosłupa, nadciśnienie, migreny',
@@ -1145,7 +1145,7 @@ export const asanas = [
     image: 'img/Utthan Pristhasana.png'
   },
   {
-    name: 'Viparita Karani',
+    name: 'Vipareeta Karani Asana',
     polishName: 'Pozycja odwrócona – nogi w górze',
     etymologia: 'Vipareeta – odwrócony, przeciwny, Karani – działanie, czynność',
     przeciwskazania: 'poważne problemy z szyją lub oczami (jaskra)',
@@ -1259,7 +1259,7 @@ export const asanas = [
     image: 'img/Hasta Pada Angushthasana.png'
   },
   {
-    name: 'Padahastasana',
+    name: 'Padahastanasana',
     polishName: 'Skłon do przodu z dłońmi pod stopami',
     przeciwskazania: 'poważne dolegliwości pleców, rwa kulszowa, choroby serca, wysokie ciśnienie krwi, przepuklina brzuszna',
     korzysci: 'masuje i tonizuje narządy trawienne, łagodzi wzdęcia, zaparcia i niestrawność, stymuluje nerwy rdzeniowe, zwiększa witalność, poprawia metabolizm i koncentrację',
@@ -1291,7 +1291,7 @@ export const asanas = [
       'Klucz: oczyszczenie i ukorzenienie. Czakra: Muladhara.',
       'Działanie: rozciąga tyły nóg i kręgosłup, pobudza krążenie, łagodzi stres.',
     ],
-    image: 'img/Padahastasana.png'
+    image: 'img/Padahastanasana.png'
   },
   {
     name: 'Sarpasana',
@@ -1839,7 +1839,7 @@ export const asanas = [
 
   /* POZYCJE RÓWNOWAGI */
   {
-    name: 'Ardha Padmottanasana',
+    name: 'Ardha Padma Padmottanasana',
     polishName: 'Pozycja pół lotosu z wyciągniętą nogą',
     etymologia: 'Ardha – „połowa”, Padma – „lotos”, Uttana – „intensywne rozciągnięcie, wyciągnięcie”',
     przeciwskazania: 'jak w innych wcześniejszych pozycjach równowagi',
@@ -1856,7 +1856,7 @@ export const asanas = [
     ],
     oddychanie: 'Wdychaj, siedząc. Wstrzymaj oddech, przyjmując i utrzymując pozycję końcową, lub oddychaj normalnie, jeśli utrzymujesz pozycję przez dłuższy czas. Wydech po opuszczeniu stopy na podłogę.',
     swiadomosc: 'Fizyczna – na utrzymaniu równowagi z użyciem stałego punktu. Duchowa – na czakrę swadhisthana (sakralna).',
-    image: 'img/Ardha Padmottanasana.png'
+    image: 'img/Ardha Padma Padmottanasana.png'
   },
   {
     name: 'Baka Dhyanasana',
@@ -2064,7 +2064,7 @@ export const asanas = [
       stabilizacja: 'noga stojąca: mięśnie własne stopy, prostowniki kolana; dno miednicy, prostowniki grzbietu, mięsień poprzeczny brzucha, stabilizatory bioder (szczególnie zginacze, przywodziciele i prostowniki biodra tylnej nogi), rotatory wewnętrzne nóg, zginacze barków, protraktory łopatek; ręka trzymająca stopę: rotatory wewnętrzne, prostowniki łokcia',
       asanyStabilizujace: 'Adho Mukha Svanasana, Anjaneyasana, Ardha Uttanasana, Ashta Chandrasana, Bhujangasana, Bhekasana, Dhanurasana, Eka Pada Raj Kapotasana I i II, Laghu Vajrasana, Raj Kapotasana, Salabhasana A, B i C, Urdhva Mukha Svanasana, Virabhadrasana III, Vrksasana',
       przygotowujeDo: 'opadanie do mostu ze stania (drop-backs), Eka Pada Raj Kapotasana',
-      kontrpozycje: 'Ardha Uttanasana, Apanasana, Supta Parivartanasana, proste skręty, Paschimottanasana, Viparita Karani, Salamba Sarvangasana, Savasana',
+      kontrpozycje: 'Ardha Uttanasana, Apanasana, Supta Parivartanasana, proste skręty, Paschimottanasana, Vipareeta Karani Asana, Salamba Sarvangasana, Savasana',
     },
     notatki: [
       'Łapiemy się za kostkę od wewnętrznej strony!',
@@ -2190,7 +2190,7 @@ export const asanas = [
   /* AKTYWACJA TUŁOWIA */
   {
     name: 'Dandayamana Bharmanasana',
-    polishName: 'Pozycja na czworakach z wyciągniętą nogą i ramieniem',
+    polishName: 'Pozycja na czworakach z wyciągniętą nogą i ramionami',
     przeciwskazania: 'urazy nadgarstków, barków i kolan, silne bóle dolnego odcinka pleców',
     korzysci: 'wzmacnia mięśnie głębokie tułowia, pleców i pośladków, stabilizuje kręgosłup i miednicę, poprawia równowagę i koordynację, przygotowuje do trudniejszych pozycji balansowych',
     notatki: [
@@ -2358,7 +2358,7 @@ export const asanas = [
       stabilizacja: 'noga na podłodze: prostowniki i przywodziciele biodra; noga uniesiona: zginacze biodra; rotatory wewnętrzne nóg, prostowniki kolan, zginacze grzbietowe stóp, mięśnie skośne, mięsień poprzeczny brzucha, retraktory łopatek',
       asanyStabilizujace: 'sama w sobie jest przygotowaniem i pozycją regenerującą, otwierającą prostowniki bioder i łydki; Adho Mukha Svanasana, Dandasana, Tadasana, Uttana Prasithasana',
       przygotowujeDo: 'Supta Konasana, Upavista Konasana, Kurmasana, Ubhaya Padangusthasana, Urdhva Mukha Paschimottanasana, Utthita Hasta Padangusthasana',
-      kontrpozycje: 'Apanasana, Supta Parivartanasana, Viparita Karani, Savasana',
+      kontrpozycje: 'Apanasana, Supta Parivartanasana, Vipareeta Karani Asana, Savasana',
     },
     notatki: [
       'Jedna z najbezpieczniejszych form skłonów; świetnie przygotowuje do głębszych skłonów. Można z paskiem.',
@@ -2376,9 +2376,9 @@ export const asanas = [
     sekwencjonowanie: {
       odpowiednik: 'Supta Virasana',
       otwarcie: 'zginacze grzbietowe stóp, zginacze kolan, odwodziciele i zginacze bioder, mięśnie brzucha, klatka piersiowa, prostowniki barków',
-      asanyOtwierajace: 'Anjaneyasana, Setu Bandha Sarvangasana, Ustrasana, Virasana',
+      asanyOtwierajace: 'Anjaneyasana, Setu Bandha Sarvangasana, Ushtrasana, Virasana',
       stabilizacja: 'prostowniki bioder, rotatory wewnętrzne nóg, zginacze kolan, mięsień poprzeczny brzucha, retraktory łopatek i zginacze barków, prostowniki łokci',
-      asanyStabilizujace: 'Anjaneyasana, Ashta Chandrasana, Balasana, Bharadvajrasana A i B, Bhekasana, Bhujangasana, Bidalasana, Dhanurasana, Garudasana, Matsyasana, Parivrtta Parsvakonasana, Parivrtta Utkatasana, Raj Kapotasana, Setu Bandha Sarvangasana, Urdhva Mukha Svanasana, Ustrasana, Virasana',
+      asanyStabilizujace: 'Anjaneyasana, Ashta Chandrasana, Balasana, Bharadvajrasana A i B, Bhekasana, Bhujangasana, Bidalasana, Dhanurasana, Garudasana, Matsyasana, Parivrtta Parsvakonasana, Parivrtta Utkatasana, Raj Kapotasana, Setu Bandha Sarvangasana, Urdhva Mukha Svanasana, Ushtrasana, Virasana',
       przygotowujeDo: 'Laghu Vajrasana, Kapotasana, Raj Kapotasana; podwinięcie palców stóp do Prapada Paryankasany',
       kontrpozycje: 'Bidalasana, Adho Mukha Svanasana, Balasana, Ananda Balasana, proste skręty, Supta Baddha Konasana, skłony do przodu w siadzie',
     },
@@ -2452,7 +2452,7 @@ export const asanas = [
       stabilizacja: 'stabilizatory barków (szczególnie retraktory łopatek, przywodziciele i prostowniki), prostowniki grzbietu, prostowniki i przywodziciele bioder, rotatory wewnętrzne nóg, prostowniki kolan, zginacze grzbietowe stóp',
       asanyStabilizujace: 'Adho Mukha Svanasana, Ardha Uttanasana, Bidalasana, Dandasana, ułożenie rąk z Prasarita Padottanasany C, Salamba Sarvangasana, Setu Bandha Sarvangasana, Uttanasana',
       przygotowujeDo: 'Karnapidasana, Salamba Sarvangasana',
-      kontrpozycje: 'Uttana Padasana, proste skręty, Adho Mukha Svanasana, Viparita Karani, Savasana',
+      kontrpozycje: 'Uttana Padasana, proste skręty, Adho Mukha Svanasana, Vipareeta Karani Asana, Savasana',
     },
     notatki: [
       'Po Sarvangasanie; można wspierać się kocem.',
@@ -2618,7 +2618,7 @@ export const asanas = [
     sekwencjonowanie: {
       odpowiednik: 'Salamba Sarvangasana',
       otwarcie: 'szyja, klatka piersiowa, zginacze barków, prostowniki grzbietu, zginacze bioder',
-      asanyOtwierajace: 'Anjaneyasana, Halasana, Prasarita Padottanasana C, Setu Bandha Sarvangasana, Viparita Karani, Virasana',
+      asanyOtwierajace: 'Anjaneyasana, Halasana, Prasarita Padottanasana C, Setu Bandha Sarvangasana, Vipareeta Karani Asana, Virasana',
       stabilizacja: 'stabilizatory barków (szczególnie retraktory łopatek, przywodziciele i prostowniki), zginacze łokci, zginacze nadgarstków, prostowniki grzbietu, prostowniki i przywodziciele bioder, rotatory wewnętrzne nóg, prostowniki kolan, zginacze grzbietowe stóp',
       asanyStabilizujace: 'Adho Mukha Svanasana, Ardha Uttanasana, Bidalasana, ułożenie rąk z Prasarita Padottanasany C, Phalakasana, Pursvottanasana, Setu Bandha Sarvangasana, Tadasana, Uttanasana',
       przygotowujeDo: 'Urdhva Padmasana; przejście – po jednej nodze – do Setu Bandha Sarvangasany; Chakorasana',

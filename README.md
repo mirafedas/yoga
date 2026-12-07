@@ -28,6 +28,9 @@ A comprehensive web application showcasing yoga asanas (poses) with detailed inf
 - `?train=on` displays 10 randomly selected asanas instead of the full list.
 - `?learn=on` displays the learning asana list. Combine it with `train=on`
   (`?learn=on&train=on`) to display 10 random asanas from that list.
+- `?ryt300=on` displays only the asanas from the 300-hour Hatha Yoga asana
+  demonstration book (list in `src/data/ryt300.js`). Combine it with `train=on`
+  (`?ryt300=on&train=on`) to display 10 random asanas from that list.
 
 ## 🚀 Getting Started
 
