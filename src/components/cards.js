@@ -4,6 +4,7 @@ import './card.js';
 import { asanas as allAsanas } from '../data/asanas.js';
 import { asanas as learningAsanas } from '../data/asanas-to-learn.js';
 import { ryt300 } from '../data/ryt300.js';
+import { LEARNED_KEY, loadLearned, saveLearned } from '../learned.js';
 
 const searchParams = new URLSearchParams(window.location.search);
 const baseAsanas = searchParams.get('learn') === 'on'
@@ -15,9 +16,21 @@ const asanas = searchParams.get('ryt300') === 'on'
   ? baseAsanas.filter((asana) => ryt300Names.has(asana.name))
   : baseAsanas;
 
+// Opanowane asany są ukryte; ?learned=on pokazuje tylko je.
+// Listę ustalamy raz, przy wczytaniu strony, więc karta oznaczona
+// w trakcie nie znika spod palca, tylko dopiero po odświeżeniu.
+const showLearned = searchParams.get('learned') === 'on';
+const learnedAtStart = loadLearned();
+const pool = asanas.filter((asana) => learnedAtStart.has(asana.name) === showLearned);
 const visibleAsanas = searchParams.get('train') === 'on'
-  ? getRandomAsanas(asanas, 10)
-  : asanas;
+  ? getRandomAsanas(pool, 10)
+  : pool;
+
+// Link do drugiego widoku, z zachowaniem pozostałych parametrów (learn, ryt300, train)
+const otherViewParams = new URLSearchParams(searchParams);
+if (showLearned) otherViewParams.delete('learned');
+else otherViewParams.set('learned', 'on');
+const otherViewHref = `${window.location.pathname}?${otherViewParams}`;
 
 function getRandomAsanas(items, count) {
   const shuffled = [...items];
@@ -41,7 +54,8 @@ const normalize = (s) =>
 export class Cards extends LitElement {
   static properties = {
     asanas: { type: Array },
-    query: { state: true }
+    query: { state: true },
+    learned: { state: true }
   };
 
   static styles = css`
@@ -51,7 +65,10 @@ export class Cards extends LitElement {
     }
 
     .nav {
-      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 24px;
       margin-bottom: 16px;
     }
 
@@ -163,6 +180,30 @@ export class Cards extends LitElement {
     super();
     this.asanas = visibleAsanas;
     this.query = '';
+    this.learned = learnedAtStart;
+    // zmiany z innej karty przeglądarki (key === null: wyczyszczono całość)
+    this._onStorage = (e) => {
+      if (e.key === LEARNED_KEY || e.key === null) this.learned = loadLearned();
+    };
+  }
+
+  connectedCallback() {
+    super.connectedCallback();
+    window.addEventListener('storage', this._onStorage);
+  }
+
+  disconnectedCallback() {
+    window.removeEventListener('storage', this._onStorage);
+    super.disconnectedCallback();
+  }
+
+  _onLearnedToggle(e) {
+    const { name, learned } = e.detail;
+    const next = new Set(this.learned);
+    if (learned) next.add(name);
+    else next.delete(name);
+    this.learned = next;
+    saveLearned(next);
   }
 
   get filteredAsanas() {
@@ -173,6 +214,13 @@ export class Cards extends LitElement {
       const haystack = normalize(`${asana.name} ${asana.polishName}`);
       return tokens.every((token) => haystack.includes(token));
     });
+  }
+
+  get emptyMessage() {
+    if (this.asanas.length || !asanas.length) return 'Nie znaleziono asan';
+    return showLearned
+      ? 'Nie masz jeszcze opanowanych asan'
+      : 'Wszystkie asany z tej listy są już opanowane 🎉';
   }
 
   _onInput(e) {
@@ -186,10 +234,14 @@ export class Cards extends LitElement {
 
   render() {
     const filtered = this.filteredAsanas;
+    const learnedCount = asanas.filter((asana) => this.learned.has(asana.name)).length;
 
     return html`
       <nav class="nav">
         <a href="${import.meta.env.BASE_URL}sequencing.html">Reguły sekwencjonowania →</a>
+        <a href=${otherViewHref}>${showLearned
+          ? '← Asany do nauki'
+          : `Opanowane (${learnedCount}) →`}</a>
       </nav>
 
       <div class="search">
@@ -208,11 +260,14 @@ export class Cards extends LitElement {
       </div>
 
       ${filtered.length === 0 ? html`
-        <p class="empty">Nie znaleziono asan</p>
+        <p class="empty">${this.emptyMessage}</p>
       ` : html`
         <div class="asanas">
           ${repeat(filtered, (asana) => asana.name, (asana) => html`
-            <yoga-card .asana=${asana}></yoga-card>
+            <yoga-card
+              .asana=${asana}
+              .learned=${this.learned.has(asana.name)}
+              @learned-toggle=${this._onLearnedToggle}></yoga-card>
           `)}
         </div>
       `}

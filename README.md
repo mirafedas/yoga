@@ -9,6 +9,7 @@ A comprehensive web application showcasing yoga asanas (poses) with detailed inf
 - 🇵🇱 **Polish Language**: Sanskrit names with Polish translations
 - ℹ️ **Detailed Information**: Benefits and contraindications for each asana
 - 📱 **Responsive Design**: Adaptive grid layout for all screen sizes
+- ✅ **Learned Cards**: Mark asanas as learned to hide them from the list after a reload; progress is saved in the browser (localStorage), no account needed
 - ⚡ **Fast Performance**: Built with Vite for optimal loading times
 
 ## 🎯 Asana Categories
@@ -26,6 +27,9 @@ A comprehensive web application showcasing yoga asanas (poses) with detailed inf
 ## 🔗 URL Parameters
 
 - `?train=on` displays 10 randomly selected asanas instead of the full list.
+- `?learned=on` displays only the asanas marked as learned, which are hidden
+  everywhere else. Unmark a card there to bring it back. It can be combined with
+  the other parameters.
 - `?learn=on` displays the learning asana list. Combine it with `train=on`
   (`?learn=on&train=on`) to display 10 random asanas from that list.
 - `?ryt300=on` displays only the asanas from the 300-hour Hatha Yoga asana
@@ -73,6 +77,7 @@ yoga/
 │   ├── components/
 │   │   ├── cards.js               # Main component with asanas grid
 │   │   └── card.js                # Individual asana card component
+│   ├── learned.js                 # Learned asanas, stored in localStorage
 │   └── main.js                    # Application entry point
 ├── index.html                     # HTML entry point
 ├── package.json                   # Dependencies and scripts

@@ -3,7 +3,8 @@ import { LitElement, html, css } from 'lit';
 export class Card extends LitElement {
   static properties = {
     asana: { type: Object },
-    showImage: { type: Boolean }
+    showImage: { type: Boolean },
+    learned: { type: Boolean }
   };
 
   static styles = css`
@@ -78,12 +79,12 @@ export class Card extends LitElement {
       object-fit: contain;
     }
 
-    /* --- info button ------------------------------------------------- */
+    /* --- corner buttons ---------------------------------------------- */
 
-    .info {
+    .info,
+    .learned {
       position: absolute;
       top: 10px;
-      right: 10px;
       z-index: 2;
       width: 28px;
       height: 28px;
@@ -92,19 +93,61 @@ export class Card extends LitElement {
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.25);
       color: white;
-      font-family: Georgia, 'Times New Roman', serif;
       font-size: 16px;
-      font-style: italic;
       font-weight: bold;
       line-height: 1;
       box-shadow: none;
       transition: background 0.2s, transform 0.2s;
     }
 
+    .info {
+      right: 10px;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic;
+    }
+
+    .learned {
+      left: 10px;
+    }
+
     .info:hover,
-    .info:focus-visible {
+    .info:focus-visible,
+    .learned:hover,
+    .learned:focus-visible {
       background: rgba(255, 255, 255, 0.45);
       transform: scale(1.1);
+    }
+
+    .learned[aria-pressed='true'] {
+      background: #2f7d55;
+    }
+
+    .tooltip {
+      position: absolute;
+      top: 12px;
+      left: 46px;
+      z-index: 2;
+      padding: 5px 9px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.8);
+      color: white;
+      font-size: 12px;
+      line-height: 14px;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    .learned:focus-visible + .tooltip {
+      opacity: 1;
+    }
+
+    /* tylko z myszą: na dotyku :hover zostaje po stuknięciu */
+    @media (hover: hover) {
+      .learned:hover + .tooltip {
+        opacity: 1;
+      }
     }
 
     /* --- details dialog ----------------------------------------------- */
@@ -263,6 +306,13 @@ export class Card extends LitElement {
   constructor() {
     super();
     this.showImage = false;
+    this.learned = false;
+  }
+
+  toggleLearned() {
+    this.dispatchEvent(new CustomEvent('learned-toggle', {
+      detail: { name: this.asana.name, learned: !this.learned }
+    }));
   }
 
   openDetails(event) {
@@ -283,6 +333,14 @@ export class Card extends LitElement {
 
   render() {
     return html`
+      <button class="learned"
+              aria-label="Opanowana: ${this.asana.name}"
+              aria-pressed=${this.learned ? 'true' : 'false'}
+              @click=${this.toggleLearned}>✓</button>
+      <span class="tooltip" aria-hidden="true">${this.learned
+        ? 'Mark as not learned'
+        : 'Mark as learned'}</span>
+
       <button class="info"
               aria-label="Więcej o pozycji ${this.asana.name}"
               @click=${this.openDetails}>i</button>
